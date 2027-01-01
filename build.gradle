@@ -38,7 +38,7 @@ def jUnitVersion = '6.1.3'
 dependencies {
     compileOnly gradleApi()
     implementation 'org.jooq:joor:0.9.17'
-    plugin 'com.github.javaparser:javaparser-symbol-solver-core:3.28.2'
+    plugin 'com.github.javaparser:javaparser-symbol-solver-core:3.29.0'
 
     testImplementation gradleTestKit()
     testImplementation 'com.google.guava:guava-base:r03'
